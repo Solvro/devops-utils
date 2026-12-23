@@ -12,8 +12,8 @@ import sys
 import pyperclip
 
 #Paths
-CONFIG_FILE="/home/bart/Documents/plik1test.txt"
-ADD_NEW_USER_SCRIPT="/home/bart/Documents/testskrypt/new-vpn-user.sh"
+CONFIG_FILE="/etc/wireguard/wg1.conf"
+ADD_NEW_USER_SCRIPT="/root/new-vpn-user.sh"
 
 
 #Normalize users from file and input user
