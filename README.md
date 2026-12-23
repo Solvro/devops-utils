@@ -16,6 +16,7 @@ such as quickly deciding who to blame for an incident by process ID
 | ------------------------------- | -------------------------------------- |
 | [inspect-pid](/bin/inspect-pid) | [inspect-pid.md](/docs/inspect-pid.md) |
 | [procscan](/bin/procscan)       | [procscan.md](/docs/procscan.md)       |
+| [let-access-tovpn](/bin/let-access-tovpn) | [let_access_tovpn.md](/docs/let_access_tovpn.md) |
 
 ## license
 
